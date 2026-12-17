@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СЕКРЕТНОЕ ДОСЬЕ // ГОУСТ (ОТГ-141)</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+    <div class="hud-grid-bg" aria-hidden="true"></div>
+
+    <header class="header">
+        <div class="container header__inner">
+            <div class="header__brand">
+                <span class="logo">ОТГ-141 // ГОУСТ</span>
+                <span class="status-badge"><span class="status-dot"></span> КАНАЛ ЗАШИФРОВАН</span>
+            </div>
+            <button class="burger-btn" id="burgerBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="mainNav">
+                <ul class="nav__list">
+                    <li><a href="#bio" class="nav__link">01. ДОСЬЕ</a></li>
+                    <li><a href="#loadout" class="nav__link">02. СНАРЯЖЕНИЕ</a></li>
+                    <li><a href="#missions" class="nav__link">03. ОПЕРАЦИИ</a></li>
+                    <li><a href="#gallery" class="nav__link">04. ГАЛЕРЕЯ</a></li>
+                    <li><a href="#contact" class="nav__link">05. СВЯЗЬ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="container hero__grid">
+                <div class="hero__content">
+                    <span class="meta-tag">ПОДРАЗДЕЛЕНИЕ: БРИТАНСКИЙ SAS // ОТГ-141</span>
+                    <h1 class="hero__title">САЙМОН «ГОУСТ» РАЙЛИ</h1>
+                    <div class="hero__status">
+                        СТАТУС ОПЕРАТИВНИКА: 
+                        <span class="status-kia">ПОГИБ В БОЮ</span> 
+                        <span class="status-active">[В СТРОЮ]</span>
+                    </div>
+                    <blockquote class="hero__quote">
+                        «Выбор между тем, что правильно, и тем, что легко — вот что определяет нас на поле боя».
+                    </blockquote>
+                    <div class="hero__actions">
+                        <a href="#bio" class="btn btn--primary">ОТКРЫТЬ ДОСЬЕ</a>
+                        <span class="coords">ШИРОТА: 51.5074° С.Ш. // ДОЛГОТА: 0.1278° З.Д.</span>
+                    </div>
+                </div>
+                <div class="hero__visual hud-box">
+    <div class="stamp-classified">СОВЕРШЕННО СЕКРЕТНО</div>
+    <div class="hero__scanline"></div>
+    <img 
+        src="assets/ghost-hero.jpg" 
+        onerror="this.onerror=null; this.src='https://unsplash.com';" 
+        alt="Оперативник Гоуст" 
+        class="hero__img"
+    >
+</div>
+
+            </div>
+        </section>
+
+        <section class="section" id="bio">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">01 // ЛИЧНОЕ ДЕЛО ОПЕРАТИВНИКА</h2>
+                    <button class="btn btn--outline btn--sm" id="toggleAllRedact">СНЯТЬ ГРИФ СЕКРЕТНОСТИ</button>
+                </div>
+                <div class="bio__grid">
+                    <div class="hud-box bio__table">
+                        <div class="bio__row"><span class="bio__label">НАСТОЯЩЕЕ ИМЯ:</span><span class="bio__val redact">Саймон Райли</span></div>
+                        <div class="bio__row"><span class="bio__label">ПОЗЫВНОЙ:</span><span class="bio__val">Гоуст (Призрак)</span></div>
+                        <div class="bio__row"><span class="bio__label">ЗВАНИЕ:</span><span class="bio__val">Лейтенант</span></div>
+                        <div class="bio__row"><span class="bio__label">ГРАЖДАНСТВО:</span><span class="bio__val">Великобритания (Манчестер)</span></div>
+                        <div class="bio__row"><span class="bio__label">СПЕЦИАЛИЗАЦИЯ:</span><span class="bio__val">Скрытная разведка, диверсии</span></div>
+                        <div class="bio__row"><span class="bio__label">УРОВЕНЬ ДОПУСКА:</span><span class="bio__val text-red">УРОВЕНЬ-1 // ТОЛЬКО ДЛЯ ОЗНАКОМЛЕНИЯ</span></div>
+                    </div>
+                    <div class="hud-box bio__story">
+                        <h3 class="card-subtitle">БИОГРАФИЧЕСКАЯ СВОДКА</h3>
+                        <p>Бывший боец 22-го полка Особой воздушной службы (SAS), завербованный капитаном Джоном Прайсом в состав элитной оперативно-тактической группы 141.</p>
+                        <p>Известен исключительной скрытностью и ношением балаклавы с принтом черепа. В ходе операции <span class="redact">«Кингфиш» и миссии в Мексике</span> пережил предательство внутри командования, после чего официально числился погибшим, выполняя <span class="redact">негласные ликвидации картеля Лас-Альмас</span>.</p>
+                        <p class="hint-text">* Нажмите на затемненные блоки [ЗАСЕКРЕЧЕНО], чтобы дешифровать данные.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="loadout">
+            <div class="container">
+                <h2 class="section__title">02 // СНАРЯЖЕНИЕ И РАДИОПЕРЕХВАТ</h2>
+                <div class="loadout__tabs">
+                    <button class="tab-btn active" data-tab="mask">БАЛАКЛАВА С ЧЕРЕПОМ</button>
+                    <button class="tab-btn" data-tab="rifle">ВИНТОВКА M4A1</button>
+                    <button class="tab-btn" data-tab="headset">ТАКТИЧЕСКАЯ ГАРНИТУРА</button>
+                </div>
+                <div class="hud-box loadout__card" id="loadoutContainer"></div>
+                <div class="hud-box audio-panel">
+    <div>
+        <span class="text-amber" id="audioLogTitle">АУДИОАРХИВ // ПЕРЕХВАТ ЧАСТОТЫ 141.8 МГц</span>
+        <p class="audio-transcript" id="audioTranscript">«Миссия провалена. В следующий раз мы их достанем.»</p>
+    </div>
+    <div class="audio-panel__controls">
+        <button class="btn btn--primary btn--sm" id="playAudioBtn">▶ ПРОСЛУШАТЬ ЛОГ</button>
+        <button class="btn btn--outline btn--sm" id="randomQuoteBtn">🎲 СЛУЧАЙНАЯ ЦИТАТА</button>
+        <div class="equalizer" id="equalizer"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+</div>
+            </div>
+        </section>
+
+        <section class="section" id="missions">
+            <div class="container">
+                <h2 class="section__title">03 // ХРОНОЛОГИЯ ОПЕРАЦИЙ</h2>
+                <div class="timeline" id="missionsContainer"></div>
+            </div>
+        </section>
+
+        <section class="section" id="gallery">
+            <div class="container">
+                <h2 class="section__title">04 // ВИЗУАЛЬНЫЙ АРХИВ (НАЖМИТЕ ДЛЯ УВЕЛИЧЕНИЯ)</h2>
+                <div class="gallery__grid" id="galleryContainer"></div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="container">
+                <h2 class="section__title">05 // ЗАШИФРОВАННЫЙ КАНАЛ СВЯЗИ</h2>
+                <form class="hud-box contact-form" id="contactForm" action="https://formspree.io/f/mvkrqarb" method="POST">
+                    <div class="form-group">
+                        <label for="callsign">ПОЗЫВНОЙ / ИМЯ ОТПРАВИТЕЛЯ *</label>
+                        <input type="text" id="callsign" name="callsign" placeholder="Например: Соуп" required minlength="2">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">КАНАЛ ОТВЕТА (ЭЛЕКТРОННАЯ ПОЧТА) *</label>
+                        <input type="email" id="email" name="email" placeholder="operator@otg141.ru" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">ТЕКСТ ШИФРОВКИ *</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Введите текст сообщения..." required minlength="10"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary">ПЕРЕДАТЬ ШИФРОВКУ</button>
+                    <div class="form-status" id="formStatus"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div>
+                <p>НОМЕР ДОКУМЕНТА: ОТГ141-ГОУСТ-2026 // УЧЕБНЫЙ ПРОЕКТ</p>
+                <p>Персонаж и вселенная Call of Duty принадлежат компании Activision.</p>
+            </div>
+            <a href="#hero" class="btn btn--outline btn--sm">НАВЕРХ ↑</a>
+        </div>
+    </footer>
+
+    <div class="modal" id="galleryModal">
+        <div class="modal__content hud-box">
+            <button class="modal__close" id="closeModalBtn">✕ ЗАКРЫТЬ</button>
+            <img src="" alt="Увеличенный кадр" id="modalImg" class="modal__img">
+            <p class="modal__caption" id="modalCaption"></p>
+        </div>
+    </div>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
+
