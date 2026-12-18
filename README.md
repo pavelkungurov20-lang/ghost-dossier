@@ -54,8 +54,8 @@ ghost-dossier/
 ```
 
 ## Проектные ссылки
-* **Публичный сайт:** https://github.io
-* **Исходный код:** https://github.com
+* **Публичный сайт:** https://pavelkungurov20-lang.github.io/ghost-dossier/#bio
+* **Исходный код:** https://github.com/pavelkungurov20-lang/ghost-dossier
 * **Планы развития:** см. файл [FUTURE.md](FUTURE.md)
 
 ## Авторские права
